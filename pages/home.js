@@ -8,8 +8,7 @@ export default function Home() {
   useEffect(() => {
     async function ensureAuth() {
       // TODO(6): If no user, redirect to /login
-      const { data } = await supabase.auth.getUser() // ANSWER(6a)
-      if (!data?.user) router.replace('/login')      // ANSWER(6b)
+
     }
     ensureAuth()
   }, [router])
