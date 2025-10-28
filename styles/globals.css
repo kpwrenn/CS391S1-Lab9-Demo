@@ -1,0 +1,9 @@
+body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial; padding: 2rem; }
+.container { max-width: 720px; margin: 0 auto; }
+.card { border: 1px solid #ddd; border-radius: 12px; padding: 1rem; }
+.row { display: flex; gap: .5rem; margin-top: .5rem; flex-wrap: wrap; }
+input { flex: 1; min-width: 260px; padding: .5rem; }
+button { padding: .5rem 1rem; cursor: pointer; }
+nav a { margin-right: 1rem; }
+small { color: #666; }
+.right { float: right; }
