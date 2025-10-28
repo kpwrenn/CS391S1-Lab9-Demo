@@ -16,9 +16,7 @@ export default function Login() {
     if (!email || !password) return setMessage('Email and password required')
     setLoading(true)
     // TODO(4): Sign in with email+password and go to /home on success
-    const { error } = await supabase.auth.signInWithPassword({ email, password }) // ANSWER(4a)
-    if (error) setMessage(error.message)
-    else router.push('/home') // ANSWER(4b)
+
     setLoading(false)
   }
 
